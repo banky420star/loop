@@ -1,0 +1,26 @@
+# Secrets — never commit
+.env
+*.key
+*.pem
+*.token
+
+# Python build / cache
+*.pyc
+**/__pycache__/
+
+# OS junk
+.DS_Store
+
+# Generated runtime artifacts (logs, screenshots, cycle snapshots, outputs)
+state/*.log
+state/latest_*
+out/next_task.md
+out/review.md
+out/status.json
+out/loop_summary.json
+history/cycle_*.md
+
+# Keep directory structure
+!state/.gitkeep
+!out/.gitkeep
+!history/.gitkeep
